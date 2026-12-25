@@ -1,0 +1,674 @@
+{
+  "schema": "eshia.content/v1",
+  "slug": "takalif-al-anam",
+  "language": "pt",
+  "direction": "ltr",
+  "source_language": "fa",
+  "translated_from": "fa",
+  "source_files": [
+    "tarid-takalif-al-anam.json"
+  ],
+  "stats": {
+    "files": 14,
+    "blocks": 128,
+    "pages": 0,
+    "footnotes": 2,
+    "images": 0,
+    "unresolved_anchors": 0,
+    "volumes": 1,
+    "volumes_skipped_corrupt": 0
+  },
+  "chapters": [
+    {
+      "id": "ch-001",
+      "title": "1- Reconhecimento da permanência da Prova de Deus na terra",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10700",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Sabe que, entre os deveres obrigatórios que recaem sobre ti durante a Ocultação Maior do Imã da Era — que as almas dos mundos sejam seu resgate —, está este: que saibas que Deus, com base no sentido do versículo «Por certo, colocarei na terra um sucessor [Surata al-Baqara: versículo 30]», desde o dia em que criou Adão (que a paz esteja sobre ele) até o estabelecimento da Ressurreição — ou quarenta dias antes da Ressurreição —, designou para as pessoas um califa que fosse Seu sucessor na terra e que se ocupasse dos assuntos do povo."
+        },
+        {
+          "type": "p",
+          "text": "A terra jamais esteve desprovida da prova de Deus; quer essa prova fosse manifesta e conhecida, quer temerosa e oculta e desconhecida, para que a prova de Deus se completasse sobre as pessoas e elas não pudessem dizer:"
+        },
+        {
+          "type": "p",
+          "text": "«Tu não designaste para nós um imã e guia de quem aprendêssemos Teus preceitos e deveres e por meio de quem nos libertássemos da ignorância.»"
+        },
+        {
+          "type": "p",
+          "text": "Antes, a prova de Deus — cuja glória é excelsa e cujo argumento é manifesto e poderoso — é sempre uma prova completa e eloquente; pois Deus (o Altíssimo) pode dizer:"
+        },
+        {
+          "type": "p",
+          "text": "«Em cada época e em cada terra, estabeleci sobre vós uma prova manifesta e um argumento firme, e vos ordenei que aprendêsseis dele os conhecimentos da religião, os princípios da doutrina e vossos preceitos e deveres — tanto nos assuntos religiosos, mundanos e escatológicos, quanto nos assuntos exteriores e interiores, formais e espirituais — e que não vos descuidásseis de sua ordem nem fôsseis negligentes a seu respeito.»"
+        },
+        {
+          "type": "p",
+          "text": "Ó Deus, abençoa Muḥammad e a Família de Muḥammad e apressa seu alívio."
+        }
+      ]
+    },
+    {
+      "id": "ch-002",
+      "title": "2- Refutação da negação da Prova presente na ocultação",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10724",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Portanto, se alguém dentre os homens de nosso tempo disser: «Em nossa época não existe uma prova manifesta e eloquente que esteja presente, observável e perceptível», sua palavra é vã e decai do grau de crédito e confiança."
+        },
+        {
+          "type": "p",
+          "text": "Pois o Mensageiro de Deus (paz e bênçãos sobre ele e os seus), no momento de seu martírio, impôs à sua comunidade deveres que a comunidade objeto de sua misericórdia estava necessariamente obrigada a cumprir e seguir."
+        },
+        {
+          "type": "p",
+          "text": "Do mesmo modo, Amir al-Mu'minin (que as bênçãos de Deus estejam sobre ele) e os demais sucessores puros e purificados daquele (que as bênçãos de Deus estejam sobre eles) também o foram; cada um deles, em seu próprio tempo, foi a prova manifesta e decisiva de Deus sobre todas as pessoas."
+        },
+        {
+          "type": "p",
+          "text": "Sempre que chegava o tempo do martírio de um deles, ele ordenava a seu povo e a seus seguidores o cumprimento de deveres dos quais não tinham alternativa senão segui-los."
+        },
+        {
+          "type": "p",
+          "text": "Essa sucessão continuou até que a questão chegou ao nobre Imã e prova da Verdade sobre todas as criaturas, isto é, o Imã Ḥasan al-ʿAskarī (que a paz esteja sobre ele)."
+        },
+        {
+          "type": "p",
+          "text": "Quando também chegou o momento de seu martírio, ele ordenou a seus seguidores e a seu povo os deveres que lhes cabiam e apresentou-lhes a prova de Deus na terra e seu sucessor entre Seus servos depois de si; isto é, seu filho M u ḥ a m m a d ibn Ḥasan al-ʿAskarī (que as bênçãos de Deus estejam sobre ambos)."
+        },
+        {
+          "type": "p",
+          "text": "Ele alcançou o imamato e a autoridade tendo apenas quatro anos de idade; à semelhança de Jesus e João (que a paz esteja sobre ambos), a cada um dos quais Deus escolheu para a estação da profecia durante a infância."
+        },
+        {
+          "type": "p",
+          "text": "Ó Deus, abençoa Muḥammad e a Família de Muḥammad e apressa seu alívio."
+        }
+      ]
+    },
+    {
+      "id": "ch-003",
+      "title": "3- Relato da apresentação do Imam do Tempo (aj) a quarenta pessoas",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10770",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Assim como foi transmitido em um relato com isnad autêntico, do xeique confiável, Muḥammad ibn ʿUthmān al-ʿUmarī (que Deus santifique seu segredo), que disse:"
+        },
+        {
+          "type": "p",
+          "text": "Abū Muḥammad, o Imã Ḥasan ibn ʿAlī (que a paz esteja sobre ambos), enquanto estávamos em sua casa, mostrou-nos seu filho. Éramos quarenta homens. Ele disse:"
+        },
+        {
+          "type": "p",
+          "text": "«Este é o vosso imã depois de mim e meu sucessor sobre vós. Obedecei-lhe e não vos disperseis em vossa religião depois de mim, pois perecereis. Sabei que, a partir de hoje, não o vereis mais.»"
+        },
+        {
+          "type": "p",
+          "text": "Os transmissores dizem: «Saímos de junto dele e não se passaram senão poucos dias até que Abū Muḥammad (que a paz esteja sobre ele) fosse martirizado.»"
+        },
+        {
+          "type": "p",
+          "text": "Fonte: Kamāl al-Dīn wa Tamām al-Niʿma: vol. 2, p. 435, ḥadīth 2."
+        },
+        {
+          "type": "p",
+          "text": "Naquele momento, o Imã dos homens e dos gênios, o Senhor da Era e do Tempo, M u ḥ a m m a d ibn Ḥasan — que as bênçãos de Deus estejam sobre ele e sobre seus pais puros —, alcançou o imamato e lhe foram confiados os depósitos da profecia e da autoridade. Ele tornou-se o califa de Deus na terra e Sua prova sobre Seus servos."
+        },
+        {
+          "type": "p",
+          "text": "Aquele (que Deus apresse seu alívio) ocultava-se das mãos dos poderosos da incredulidade e dos governantes opressores, por temor de ser morto. Alguns de seus seguidores, amantes e xiitas tinham a honra de chegar à sua presença de modo oculto e secreto; e outros não encontravam caminho para alcançar sua presença."
+        },
+        {
+          "type": "p",
+          "text": "Por isso, recorriam a quem tinha a possibilidade de ser recebido na presença do Imã, confiavam-lhe suas necessidades e seus pedidos e recebiam sua resposta."
+        },
+        {
+          "type": "p",
+          "text": "Essa situação continuou assim até que, da parte sagrada, foi emitida para eles esta mensagem:"
+        },
+        {
+          "type": "p",
+          "text": "Ó Deus, abençoa Muḥammad e a Família de Muḥammad e apressa seu alívio."
+        }
+      ]
+    },
+    {
+      "id": "ch-004",
+      "title": "4- A representação especial e Uthman ibn Sa'id al-Amri",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10784",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Mas agora a aflição e a dificuldade se intensificaram. Designei para vós alguém a quem recorrerdes em vossas necessidades e cuja palavra aceitareis; pois o que ele diz, diz por mim, e o que ele vos transmite, transmite por mim."
+        },
+        {
+          "type": "p",
+          "text": "Ele é o xeique confiável e fidedigno, 'Uthman b. Sa'id al-'Umari (que Deus se compraza com ele); aquele mesmo que foi representante do Imam 'Ali al-Naqi e do Imam al-Hasan al-'Askari (que a paz esteja sobre ambos)."
+        },
+        {
+          "type": "p",
+          "text": "Este xeique confiável, depois disso, assumiu a posição de representação da Prova de Deus (que Deus apresse o seu alívio e facilite o seu aparecimento) e encarregou-se desse assunto por cerca de seis anos, até que Deus (o Altíssimo) o retirou deste mundo; e esse evento ocorreu no ano 267 da Hégira."
+        },
+        {
+          "type": "p",
+          "text": "Depois dele, seu sucessor, seu filho mais velho, o xeique confiável e de elevada posição, Muhammad b. 'Uthman, assumiu essa responsabilidade, e todos os assuntos lhe foram confiados. Ele foi, por cerca de cinquenta anos, a referência dos xiitas e o refúgio da comunidade, até que Deus o chamou à morada da eternidade."
+        },
+        {
+          "type": "p",
+          "text": "Segundo o relato de «'Awalim», esse evento ocorreu no final de Jumada al-Ula do ano 305 da Hégira, e, segundo outro relato, no ano 304 da Hégira."
+        },
+        {
+          "type": "p",
+          "text": "Depois disso, esse assunto passou ao nobre e venerável xeique Husayn b. Ruh al-Nawbakhti. Ele exerceu o cargo de representação por cerca de vinte e um anos, até que Deus o alojou, no mês de Sha'ban do ano 326 da Hégira, em Seu amplo Paraíso."
+        },
+        {
+          "type": "p",
+          "text": "Depois disso, essa responsabilidade foi confiada a Abu al-Hasan Muhammad b. 'Ali al-Samari. Quando o momento de sua morte se aproximou, foi emitido para ele, da parte sagrada (que nossas almas sejam seu resgate), este elevado decreto:"
+        },
+        {
+          "type": "p",
+          "text": "Conforme veio no livro «al-Ihtijaj»:"
+        },
+        {
+          "type": "p",
+          "text": "Em nome de Deus, o Clemente, o Misericordioso."
+        },
+        {
+          "type": "p",
+          "text": "Ó 'Ali b. Muhammad al-Samari! Que Deus engrandeça a recompensa de teus irmãos em tua aflição; pois tu deixarás este mundo dentro de seis dias. Assim, põe em ordem os teus assuntos e não faças testamento a ninguém para que seja teu sucessor após tua morte; pois a Ocultação completa já se estabeleceu, e não haverá aparecimento senão após a permissão de Deus (o Altíssimo). E isso somente depois de transcorrido um longo tempo, do endurecimento dos corações e de a terra se encher de injustiça."
+        },
+        {
+          "type": "p",
+          "text": "E em breve surgirão, dentre os meus xiitas, pessoas que afirmarão ter tido a visão [e o encontro com o Imam]. Sabei! Quem quer que, antes da saída do Sufyani (que a maldição de Deus esteja sobre ele) e da ocorrência do Grito, afirmar ter tido a visão, é um mentiroso caluniador."
+        },
+        {
+          "type": "p",
+          "text": "E não há força nem poder senão por Deus, o Elevado, o Grande."
+        },
+        {
+          "type": "p",
+          "text": "Fonte: al-Ihtijaj, Xeique al-Tabarsi: vol. 2, p. 297."
+        },
+        {
+          "type": "p",
+          "text": "Ó Deus, concede bênçãos a Muhammad e à família de Muhammad e apressa o seu alívio."
+        }
+      ]
+    },
+    {
+      "id": "ch-005",
+      "title": "5- Fim da representação de Ali ibn Muhammad al-Samuri",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10805",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "... e, tal como o Imam (que a paz esteja sobre ele) havia ordenado, assim também ocorreu a situação de 'Ali b. Muhammad al-Samari (que Deus se compraza com ele); ele (que Deus santifique sua alma) faleceu após o transcurso de seis dias do mês de Sha'ban do ano 329 da Hégira, segundo o relato de Ibn Tawus, e em meados do mês de Sha'ban do ano 329 da Hégira, segundo o relato do autor de «'Awalim», ou no ano 328 da Hégira, segundo o relato do autor de «Madinat al-Ma'ajiz»."
+        },
+        {
+          "type": "p",
+          "text": "E al-Samari — segundo um relato de Muhammad b. Ya'qub al-Kulayni — escreveu à parte sagrada e pediu àquele Sagrado um sudário, para saber quando seria sua morte. Foi emitido, da parte dele, um decreto no qual se dizia:"
+        },
+        {
+          "type": "p",
+          "text": "«Tu dele precisarás no ano 81 da Hégira.»"
+        },
+        {
+          "type": "p",
+          "text": "O sudário chegou às suas mãos um mês antes de sua morte, e al-Samari partiu deste mundo no mesmo dia que o Imam havia anunciado."
+        },
+        {
+          "type": "p",
+          "text": "A Ocultação Menor durou 74 anos. Nesse período, foram emitidos gradualmente, da parte sagrada, deveres e instruções suficientes e claros, para que servissem de guia de ação a todos os que nasceriam durante a Ocultação Maior, até o momento em que o sol do aparecimento daquele Sagrado (que as bênçãos de Deus estejam sobre ele) despontasse do horizonte da misericórdia divina."
+        },
+        {
+          "type": "p",
+          "text": "Também foram emitidas instruções específicas, além dos deveres legados por seus pais infalíveis (que a paz esteja sobre eles), cujo cumprimento é necessário e inescusável para todo aquele que alcançar o período da Ocultação Maior."
+        },
+        {
+          "type": "p",
+          "text": "Ó Deus, concede bênçãos a Muhammad e à família de Muhammad e apressa o seu alívio."
+        }
+      ]
+    },
+    {
+      "id": "ch-006",
+      "title": "6- Diretriz do Imam al-Hadi (as) para a era da ocultação",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10819",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "... e entre elas estão instruções que os nobres pais daquele Sagrado (que as bênçãos de Deus estejam sobre todos eles) emitiram. Entre elas está um relato transmitido no livro «al-Ihtijaj» do Sagrado Imam 'Ali b. Muhammad al-Hadi (que a paz esteja sobre ele), que disse:"
+        },
+        {
+          "type": "p",
+          "text": "«Se, após a ocultação do vosso Qa'im, não restarem sábios que convoquem as pessoas a ele, que as guiem até ele, que defendam a sua religião com as provas e os argumentos divinos, e que salvem os servos débeis de Deus das armadilhas de Satanás (que a maldição de Deus esteja sobre ele) e de seus seguidores rebeldes, bem como das armadilhas dos nasibis, não restará ninguém que não se afaste da religião de Deus."
+        },
+        {
+          "type": "p",
+          "text": "Mas esses mesmos sábios são os que seguram as rédeas dos corações dos xiitas débeis, tal como o timoneiro segura o leme do navio. Eles são, junto de Deus (Poderoso e Majestoso), as pessoas mais excelsas.»"
+        },
+        {
+          "type": "p",
+          "text": "Fonte: al-Ihtijaj: vol. 2, p. 260."
+        },
+        {
+          "type": "p",
+          "text": "Ó Deus, concede bênçãos a Muhammad e à família de Muhammad e apressa o seu alívio."
+        }
+      ]
+    },
+    {
+      "id": "ch-007",
+      "title": "7- Rescrito do Imam do Tempo (aj) a Ishaq ibn Ya'qub",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10837",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "... e entre elas estão as instruções que o Imam (que Deus, (o Altíssimo), apresse o seu alívio) deu às pessoas para que, durante a Ocultação Maior, se mantenham firmes nos princípios e nos ramos da sua religião e observem o modo de agir segundo eles. Esta matéria consta no tawqi‘ emitido em resposta às questões de Ishaq ibn Ya‘qub (que Deus tenha misericórdia dele), dirigido a Muhammad ibn ‘Uthman (que Deus esteja satisfeito com ambos), e transmitido no livro al-Ihtijaj e em outros livros considerados confiáveis entre os Imamitas, nos seguintes termos:"
+        },
+        {
+          "type": "p",
+          "text": "«Quanto aos acontecimentos e às ocorrências recém-surgidas, recorrei aos transmissores dos nossos hadith; pois eles são a minha prova sobre vós, e eu sou a prova de Deus sobre eles.»"
+        },
+        {
+          "type": "p",
+          "text": "Fontes: - al-Ihtijaj: vol. 2, p. 283."
+        },
+        {
+          "type": "p",
+          "text": "- al-Khara’ij wa al-Jara’ih: vol. 3, p. 1114."
+        },
+        {
+          "type": "p",
+          "text": "- al-Ghayba, al-Tusi: p. 291."
+        },
+        {
+          "type": "p",
+          "text": "Como vedes, aquele Nobre (que a paz esteja sobre ele), nos acontecimentos e nas questões que surgem durante a Ocultação Maior, ordenou-nos recorrer aos transmissores dos hadith (*) da Ahl al-Bayt (que a paz esteja sobre eles); pessoas que conhecem as indicações ocultas e os intentos de suas palavras, e compreendem corretamente os seus conhecimentos e as suas intenções (que a paz de Deus esteja sobre eles), e aquele Nobre os estabeleceu como a sua prova sobre nós."
+        },
+        {
+          "type": "p",
+          "text": "Portanto, quem recorrer a eles nos seus assuntos religiosos, salvar-se-á; quem se opuser a eles, cairá na perdição; e quem se afastar deles, na verdade terá se afastado da prova de Deus e, no fim, não encontrará à sua espera senão a ruína."
+        },
+        {
+          "type": "p",
+          "text": "Nota:"
+        },
+        {
+          "type": "p",
+          "text": "(*)- O que se entende por transmissores de hadith são os xiitas da Ahl al-Bayt que possuam conhecimento e domínio científico das ciências e dos ensinamentos da religião e da escola da Ahl al-Bayt; portanto, não se pode restringir isso a uma classe social que vista um uniforme particular composto de ‘aba’, turbante, labada, qaba’ e dishdasha."
+        },
+        {
+          "type": "p",
+          "text": "Ó Deus, abençoa Muhammad e a Família de Muhammad e apressa o seu alívio."
+        }
+      ]
+    },
+    {
+      "id": "ch-008",
+      "title": "8- Vigilância da alma na presença do Imam da Época (aj)",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10855",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A obtenção e a instauração do estado de vigilância diante do Imam da Era (que as nossas almas sejam o seu resgate): sabei que um dos deveres mais difíceis e mais pesados que recaem sobre o ser humano na época e na era da Ocultação do Imam da Era é o estado de vigilância da alma diante do Imam da Era."
+        },
+        {
+          "type": "p",
+          "text": "O significado desta vigilância é que o ser humano tenha em consideração o seu Imam em todas as suas condutas e ações, e em todas as suas obras e palavras, e saiba com certeza que aquele Nobre, onde quer que esteja, está com ele e nem por um instante está desatento à sua condição."
+        },
+        {
+          "type": "p",
+          "text": "Supõe que tenhas um xeique e mestre espiritual que, por meio de árduas e numerosas disciplinas ascéticas, tenha alcançado as estações divinas e se tenha tornado consciente de muitos dos teus estados imaginativos e interiores. Por algum tempo, foste seu companheiro e te familiarizaste com ele. Por Deus, repara como, em tal situação, serás vigilante diante dele na tua conduta e na tua fala, tanto no exterior quanto no interior; e como te controlarás para que nada de ti proceda que seja contrário às boas maneiras ou incompatível com o método e o hábito que lhe agradam, seja ao sentar-te e ao levantar-te, seja na conduta, no beber e no comer, na oração e na adoração, e na presença do coração, tanto na solidão e na sua ausência quanto na sua presença e sob o seu olhar."
+        },
+        {
+          "type": "p",
+          "text": "Vê também como, quer por desejo, quer por necessidade, te obrigas a escolher bons caracteres e obras louváveis e a afastar-te das condutas reprováveis; por temor de que não venha de ti um ato contrário ao seu agrado, seja no exterior, seja no interior, e, em consequência, venhas a ser objeto da sua censura e repreensão, ou que ele se torne avesso a ti e deixe de te fazer companhia e de te dar convivência, ou que a tua posição diante dele se rebaixe."
+        },
+        {
+          "type": "p",
+          "text": "Ó Deus, abençoa Muhammad e a Família de Muhammad e apressa o seu alívio."
+        }
+      ]
+    },
+    {
+      "id": "ch-009",
+      "title": "9- Desatenção das pessoas quanto ao conhecimento do Imam sobre seus estados",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10871",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Por Deus, a maioria das pessoas do nosso tempo não atribui ao Imam do seu tempo (que as almas dos mundos sejam o seu resgate) o lugar e a atenção que atribui a tal mestre espiritual. Elas imaginam que aquele Nobre não tem conhecimento dos seus estados exteriores e das suas condições interiores; pois, na opinião delas, o Imam (que a paz esteja sobre ele), por causa dos véus pesados e das impurezas dos seus olhos, está oculto às suas vistas e permanece aprisionado atrás da cortina da Ocultação. Quando, na verdade, aquele Nobre está presente nas cidades e nas terras, contemplando os pensamentos e as ideias, embora esteja ausente dos olhos."
+        },
+        {
+          "type": "p",
+          "text": "Aquele Nobre, no seu nobre tawqi‘ dirigido ao xeique íntegro, o venerável Xeique Mufid (que Deus, (o Altíssimo), esteja satisfeito com ele), disse: «Nós temos conhecimento abrangente das vossas notícias e das vossas condições, e nenhuma das vossas notícias nos permanece oculta.»"
+        },
+        {
+          "type": "p",
+          "text": "E"
+        },
+        {
+          "type": "p",
+          "text": "em outro lugar disse: «Não somos negligentes no cuidado e na observância da vossa condição, nem nos esquecemos da vossa recordação; e se assim não fosse, a calamidade e a aflição teriam caído sobre vós e os vossos inimigos vos teriam aniquilado.».(1)",
+          "footnotes": [
+            {
+              "ref": "1",
+              "text": "al-Ihtijaj: vol. 2, p. 323."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "... Ó Deus, concede bênçãos a Muhammad e à família de Muhammad, e afasta [todo mal] do Teu Wali e Teu Califa, e da Tua Língua, e d'Aquele que se ergue pela Tua justiça, e d'Aquele que engrandece a Tua sacralidade, e d'Aquele que expressa por Ti, e d'Aquele que pronuncia o Teu juízo, e do Teu Olho que vê, e do Teu Ouvido que escuta, e da Tua Testemunha sobre os Teus servos, e da Tua Prova sobre as Tuas criaturas..."
+        },
+        {
+          "type": "p",
+          "text": "«... Ó Deus, envia bênçãos sobre Muhammad e a família de Muhammad, e defende e protege o Teu Wali e Teu Califa, e a Tua Língua, e Aquele que se ergue pela Tua justiça, e Aquele que engrandece a Tua sacralidade, e Aquele que expressa a verdade da Tua parte, e Aquele que pronuncia o Teu juízo, e o Teu Olho que vê, e o Teu Ouvido que escuta, e a Tua Testemunha sobre os Teus servos, e a Tua Prova sobre as Tuas criaturas...».(2)",
+          "footnotes": [
+            {
+              "ref": "2",
+              "text": "Iqbal al-A'mal [ed. antiga]: vol. 1, p. 144."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Ainda assim, eles imaginam que o seu Imam (que Deus apresse o seu alívio) não sabe com o que estão ocupados, como passam os dias e as noites de suas vidas e com quais jogos e diversões se entretêm e se comprazem."
+        },
+        {
+          "type": "p",
+          "text": "Por isso, vê-se como se mostram tão negligentes e displicentes para com ele, e como não cumprem o seu direito da maneira que lhes incumbe. Desobedecem-no com todo tipo de pecados; mais ainda, afligem-no com diversas formas de molestação. Praticam atos que provocam o seu afastamento e se tornam causa de sua aflição e aversão. A cada hora e a cada instante, emanam deles atos feios, condutas reprováveis e caracteres vis e indignos, que causam tristeza e pesar ao seu Imam."
+        },
+        {
+          "type": "p",
+          "text": "Apesar de tudo isso, consideram-se a si mesmos entre os seus seguidores e xiitas, e entre os que pertencem ao seu amor e à sua wilaya, e reivindicam amor, afeição, xiismo e sacrifício em seu caminho. Não se envergonham diante de Deus, do Profeta, dos Imames e de seu Imam do Tempo (que a paz e as bênçãos de Deus estejam sobre todos eles), e supõem que o seu Imam desconhece os seus atos feios e está satisfeito com as suas condutas reprováveis."
+        },
+        {
+          "type": "p",
+          "text": "Fontes: Ó Deus, concede bênçãos a Muhammad e à família de Muhammad e apressa o seu alívio."
+        }
+      ]
+    },
+    {
+      "id": "ch-010",
+      "title": "10- Efeitos e estações da vigilância diante do Imam do Tempo (aj)",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10890",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Em suma, se observares esta vigilância diante do teu Imam e em todos os aspectos da tua vida, alcançarás estações que jamais passaram pela mente de nenhum ser humano. Nesse caso, de ti não procederá senão aquilo que for de seu agrado; e o seu agrado é o agrado de Deus, o Misericordioso, cuja Majestade é sublime."
+        },
+        {
+          "type": "p",
+          "text": "Sabe, pois, com certeza, que nenhum dos awliya' de Deus alcançou qualquer grau, e nenhum dos sinceros chegou à estação da sinceridade, senão pela bênção da vigilância. Portanto, é digno e apropriado que conheças os deveres que te incumbem e que vigies a ti mesmo em todos os teus estados e em todas as tuas condutas, interiores e exteriores."
+        },
+        {
+          "type": "p",
+          "text": "E"
+        },
+        {
+          "type": "p",
+          "text": "que saibas com certeza que o Imam (que a paz esteja sobre ele) é testemunha de todas as tuas obras, condutas e palavras, e jamais se descuida de teu estado, nem por um só instante."
+        },
+        {
+          "type": "p",
+          "text": "Além disso, as tuas obras são apresentadas ao teu Imam ao longo da semana, a cada segunda-feira e quinta-feira, ou a cada dia; são também apresentadas ao Profeta Nobre (paz e bênçãos sobre ele e os seus) e aos demais Imames da Guia, bem como a muitos dos anjos do Misericordioso (que as bênçãos de Deus estejam sobre todos eles), e eles tomam conhecimento das boas e más ações de tuas obras, conforme foi transmitido em Wasa'il al-Shi'a:"
+        },
+        {
+          "type": "p",
+          "text": "Que as obras dos servos são apresentadas ao Mensageiro de Deus (paz e bênçãos sobre ele e os seus) e aos Imames (que a paz esteja sobre eles), a cada dia, tanto as boas quanto as más; portanto, acautelai-vos. E isso é o que diz Deus (Poderoso e Majestoso): «E dize: Agi, pois Deus verá a vossa obra, e também o Seu Mensageiro e os crentes»."
+        },
+        {
+          "type": "p",
+          "text": "«As obras dos servos, tanto as dos justos quanto as dos ímpios, são apresentadas a cada dia ao Mensageiro de Deus e aos Imames da Guia (que a paz esteja sobre eles); portanto, acautelai-vos. E esta é a palavra de Deus: “E dize: Esforçai-vos em agir, pois Deus verá a vossa obra, e também o Seu Mensageiro e os crentes” [Sura at-Tawba: versículo 105]».»."
+        },
+        {
+          "type": "p",
+          "text": "Fonte: Wasa'il al-Shi'a: vol. 16, p. 109, h. [21109] 8."
+        },
+        {
+          "type": "p",
+          "text": "Ó Deus, concede bênçãos a Muhammad e à família de Muhammad e apressa o seu alívio."
+        }
+      ]
+    },
+    {
+      "id": "ch-011",
+      "title": "11- Texto árabe do relato de Muhammad ibn Uthman al-Amri",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10898",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Conforme foi transmitido em um relato, com um isnad autêntico, do Shaykh confiável, Muhammad ibn 'Uthman al-'Umari (que Deus santifique o seu segredo), que disse:"
+        },
+        {
+          "type": "p",
+          "text": "Muhammad ibn 'Uthman al-'Umari (que Deus esteja contente com ele) disse: Disseram: Abu Muhammad al-Hasan ibn 'Ali (que a paz esteja sobre ele) apresentou-nos [seu filho] quando estávamos em sua casa, e éramos quarenta homens. Então disse: «Este é o vosso Imam depois de mim e o meu Califa sobre vós. Obedecei-lhe e não vos disperseis, depois de mim, nas vossas religiões, pois perecereis. Em verdade, não o vereis depois do vosso dia de hoje». Disseram: Então saímos de junto dele, e não se passaram senão poucos dias até que Abu Muhammad (que a paz esteja sobre ele) faleceu."
+        },
+        {
+          "type": "p",
+          "text": "«Abu Muhammad, o Imam al-Hasan ibn 'Ali (que a paz esteja sobre ambos), enquanto estávamos em sua casa, mostrou-nos o seu filho [sucessor]. Éramos quarenta homens. Então ele disse:"
+        },
+        {
+          "type": "p",
+          "text": "«Este é o vosso Imam depois de mim e o meu sucessor sobre vós. Obedecei-lhe e não vos disperseis, depois de mim, na vossa religião, pois perecereis. Sabei que, depois de hoje, não o vereis mais.»"
+        },
+        {
+          "type": "p",
+          "text": "Os narradores dizem: «Saímos da sua presença, e não se passaram senão poucos dias até que Abu Muhammad (que a paz esteja sobre ele) alcançou o martírio.»"
+        },
+        {
+          "type": "p",
+          "text": "Fonte: Kamal al-Din wa Tamam al-Ni'ma, vol. 2, p. 435, hadith 2."
+        },
+        {
+          "type": "p",
+          "text": "Naquele momento, o Imam dos homens e dos jinn, o Senhor do Tempo e da Era, Muhammad ibn al-Hasan — que as bênçãos de Deus sejam sobre ele e sobre os seus pais puros — alcançou o Imamato, e os depósitos da profecia e da wilayah lhe foram confiados. Ele tornou-se o califa de Deus na terra e a Sua prova sobre os Seus servos."
+        },
+        {
+          "type": "p",
+          "text": "Por temor de ser morto, ele ocultava-se das mãos dos poderosos da descrença e dos governantes opressores. Alguns dos seus seguidores, amantes e xiitas tinham a honra de se apresentar diante dele em segredo e de modo oculto; outros, porém, não encontravam caminho para alcançar a sua presença."
+        },
+        {
+          "type": "p",
+          "text": "Por isso, recorriam àquele que tinha a possibilidade de se honrar com a presença do Imam, confiavam-lhe as suas necessidades e os seus pedidos, e recebiam a sua resposta."
+        },
+        {
+          "type": "p",
+          "text": "Esta situação continuou assim até que, da Nahiya Sagrada, lhes foi emitida esta mensagem:"
+        },
+        {
+          "type": "p",
+          "text": "Ó Deus, abençoa Muhammad e a Família de Muhammad e apressa o seu alívio."
+        }
+      ]
+    },
+    {
+      "id": "ch-012",
+      "title": "12- Alcançar a estação da intimidade e do amor pelo Imam",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10921",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Na obtenção do grau de veracidade e certeza em relação ao Imam (que as nossas almas sejam o seu resgate), quando te obrigares à vigilância de ti mesmo e a ela te aferrares, percorres os seus caminhos e nela perseverares, obter-se-á inevitavelmente para ti o grau de intimidade e de absorção, e o teu coração saciar-se-á do amor do Imam, do teu senhor e do teu mestre. Nesse momento, o teu amor deve provir da profundeza do teu coração..."
+        },
+        {
+          "type": "p",
+          "text": "e"
+        },
+        {
+          "type": "p",
+          "text": "deves aniquilar-te de tal modo no amor e na wilayah do teu Imam que sejas como ferro fundido, no qual, pelo convívio e pelo contacto com o fogo, os efeitos do fogo se manifestam."
+        },
+        {
+          "type": "p",
+          "text": "e"
+        },
+        {
+          "type": "p",
+          "text": "não sejas mentiroso no amor por ele; e guarda-te de ser, no amor por ele, como aquele de quem Sayyid Ibn Tawus (que Deus santifique o seu segredo) faz menção no livro Kashf al-Mahajja, quando diz ao seu filho:"
+        },
+        {
+          "type": "p",
+          "text": "«Ó meu filho Muhammad! E também o teu irmão, e todo aquele em cujas mãos este meu livro chegar: recomendo-te que sejas veraz na conduta e no trato com Deus (gloriosa seja a Sua Majestade) e com o Seu Mensageiro (paz e bênçãos sobre ele e os seus), e que preserves o testamento de ambos acerca daquilo que anunciaram sobre o aparecimento do nosso mestre, o Mahdi (que a paz esteja sobre ele); pois encontrei, nas palavras e nas ações de muitas pessoas acerca do hadith e do discurso relativo a ele, uma contradição, por muitos aspectos, com a crença e a convicção verdadeiras que afirmam ter.»"
+        },
+        {
+          "type": "p",
+          "text": "Algumas observações:"
+        },
+        {
+          "type": "p",
+          "text": "1) «Muraqaba», aqui, significa a vigilância constante de si mesmo e da própria conduta diante de Deus."
+        },
+        {
+          "type": "p",
+          "text": "2) «Istighraq» significa submergir e imergir profundamente no estado de intimidade e de atenção espiritual ao Imam (que as bênçãos de Deus sejam sobre ele)."
+        },
+        {
+          "type": "p",
+          "text": "3) «Aniquilar-te» significa o apagamento do egoísmo e da presunção no amor e na wilayah do Imam."
+        },
+        {
+          "type": "p",
+          "text": "4) A comparação do «ferro incandescente» refere-se a um ferro que, pela intensidade do calor, se tornou rubro e fundido e manifesta em si os efeitos do fogo; o sentido é que o amor verdadeiro pelo Imam da Era (que Deus apresse o seu alívio) deve produzir tal efeito na existência do ser humano que os seus sinais se manifestem no seu comportamento e nos seus estados."
+        },
+        {
+          "type": "p",
+          "text": "Ó Deus, abençoa Muhammad e a Família de Muhammad e apressa o seu alívio."
+        }
+      ]
+    },
+    {
+      "id": "ch-013",
+      "title": "13- Crítica à desatenção diante do atraso do reaparecimento do Imam",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10933",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Percebi que, se a alguém que crê no seu Imamato se perde um cavalo, ou um dirham, ou um dinar, o seu pensamento e o seu estado exterior se ocupam da busca desse objeto perdido, e ele emprega o máximo do seu esforço para o recuperar; mas não vi que tivesse, pela demora deste grande e sublime senhor em reparar o Islão e a fé e em extirpar as raízes dos incrédulos e dos transgressores, um empenho e uma preocupação de coração comparáveis ao apego e à inclinação que demonstra por essas coisas insignificantes!"
+        },
+        {
+          "type": "p",
+          "text": "Como, pois, pode alguém que possui tais atributos crer que reconheceu o direito de Deus (gloriosa seja a Sua Majestade) e o direito do Seu Mensageiro (paz e bênçãos sobre ele e os seus), e que crê no Imamato do Sahib al-Zaman (que as bênçãos de Deus sejam sobre ele) com o supremo amor e a suprema wilayah em relação à sua nobre posição, tal como afirma?!"
+        },
+        {
+          "type": "p",
+          "text": "Vi alguém que dizia crer que a liderança e a chefia do Imam são obrigatórias, que o seu aparecimento é necessário e que as disposições do seu Imamato devem ser postas em prática; mas, se um dos que afirmava ser inimigo do seu Imamato, dentre os sultões e governantes, se voltava para ele e o favorecia com a sua benevolência e as suas dádivas, o seu pensamento e o seu coração se apegavam à permanência desse sultão mencionado, e isso mesmo o desviava de pedir o [aparecimento do] Mahdi (que a paz esteja sobre ele) e também daquilo que lhe era obrigatório, isto é, o desejo da destituição daquele governante que lhe era benévolo."
+        },
+        {
+          "type": "p",
+          "text": "Vi alguém que afirmava considerar obrigatório alegrar-se com a sua alegria e entristecer-se com a sua tristeza (que as bênçãos de Deus sejam sobre ele)."
+        },
+        {
+          "type": "p",
+          "text": "Ele dizia: ele crê que tudo o que existe neste mundo foi tomado das mãos do Mahdi, e que os povos e os soberanos o usurparam das mãos dele; contudo, não o vejo tão afetado por essa pilhagem e espoliação quanto se veria afetado caso aquele sultão lhe tomasse um dirham ou um dinar, ou lhe arrebatasse uma propriedade, bens imóveis ou riquezas."
+        },
+        {
+          "type": "p",
+          "text": "Onde está, pois, esse estado, e onde está aquela dignidade e aquele reconhecimento de Deus (Poderoso e Majestoso), de Seu Mensageiro (paz e bênçãos sobre ele e os seus) e dos sucessores (que a paz esteja sobre eles)?!"
+        },
+        {
+          "type": "p",
+          "text": "Ó Deus, abençoa Muhammad e a Família de Muhammad e apressa o seu alívio."
+        }
+      ]
+    },
+    {
+      "id": "ch-014",
+      "title": "14- Firmeza e moderação na estação da intimidade e da sinceridade",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10949",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Assim, quando alcançares essa estação — isto é, a estação da intimidade e da absorção —, não deves descuidar-te de teu próprio estado nem negligenciar tua condição e teu grau; para que certas causas exteriores ou interiores não venham a provocar a separação e o rompimento entre ti e esse estado, e essa estação não se desvaneça de ti. Antes, é indispensável que perseveres e guardes o equilíbrio, até que em teu ser se forme uma disposição sagrada e firme."
+        },
+        {
+          "type": "p",
+          "text": "E"
+        },
+        {
+          "type": "p",
+          "text": "quando essa disposição se tiver estabelecido em ti, serás sincero e puro em teu amor por ele (que nossas almas sejam seu resgate), de tal modo que te aniquilarás no amor por ele e nele te dissolverás e desaparecerás."
+        },
+        {
+          "type": "p",
+          "text": "Pois"
+        },
+        {
+          "type": "p",
+          "text": "esse estado não se alcança apenas por palavras e pela língua; antes, para que ele se produza, é indispensável que esvazies teu coração do amor por outro que não ele e o adornes com o amor por ele, a fim de que não te conteis entre aqueles a respeito dos quais teu Imam (que a paz esteja sobre ele) disse:"
+        },
+        {
+          "type": "p",
+          "text": "«Por Deus, se vos pusermos à prova, não encontraremos entre vós quem tenha um amor puro por nós.»"
+        },
+        {
+          "type": "p",
+          "text": "Antes, sê daqueles a respeito dos quais o Imam disse:"
+        },
+        {
+          "type": "p",
+          "text": "«Se eu golpeasse o crente sobre o seu nariz, ainda assim ele não me odiaria; e se eu desse ouro e prata ao hipócrita, ele não me amaria.»"
+        },
+        {
+          "type": "p",
+          "text": "E"
+        },
+        {
+          "type": "p",
+          "text": "depois que te tiveres imposto a vigilância, a tiveres observado com firmeza, dela te tiveres beneficiado e desfrutado — e quão excelente bênção é a bênção da vigilância — e te tiveres tornado sincero e puro em teu amor por ele, é inevitável que esse elixir vermelho e esse enxofre supremo corram por todos os teus membros exteriores e por teu interior e teu âmago, e te tornem como ouro puro e refinado."
+        },
+        {
+          "type": "p",
+          "text": "Então te incumbe ascender e elevar-te à estação da certeza, e empregar o máximo de tua capacidade e de teu esforço na obtenção dessa estação, ainda que seja na medida de um fio de cabelo ou de um fio de lã."
+        },
+        {
+          "type": "p",
+          "text": "E"
+        },
+        {
+          "type": "p",
+          "text": "a estação precedente quase não se completa senão com a união do grau da certeza a ela. Assim como os que duvidam são rejeitados e indesejáveis, também aquele que, na estação da wilaya do Imam (que Deus apresse o seu alívio), cai na dúvida e na hesitação não estará entre aqueles que Deus (Poderoso e Majestoso), Seu Mensageiro e os Imames infalíveis (que a paz esteja sobre eles) amam."
+        },
+        {
+          "type": "p",
+          "text": "Ó Deus, abençoa Muhammad e a Família de Muhammad e apressa o seu alívio."
+        }
+      ]
+    }
+  ],
+  "title": "Os Deveres das Pessoas durante a Ocultação do Imã (que as orações e a paz estejam sobre ele)"
+}
