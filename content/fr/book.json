@@ -1,0 +1,674 @@
+{
+  "schema": "eshia.content/v1",
+  "slug": "takalif-al-anam",
+  "language": "fr",
+  "direction": "ltr",
+  "source_language": "fa",
+  "translated_from": "fa",
+  "source_files": [
+    "tarid-takalif-al-anam.json"
+  ],
+  "stats": {
+    "files": 14,
+    "blocks": 128,
+    "pages": 0,
+    "footnotes": 2,
+    "images": 0,
+    "unresolved_anchors": 0,
+    "volumes": 1,
+    "volumes_skipped_corrupt": 0
+  },
+  "chapters": [
+    {
+      "id": "ch-001",
+      "title": "1- Connaître la permanence de la Preuve de Dieu sur terre",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10700",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Sache que parmi les devoirs obligatoires qui t’incombent durant la grande occultation de l’Imam du Temps — que les âmes de tous les mondes lui soient sacrifiées —, il y a ceci : tu dois savoir que Dieu, selon la teneur du verset « Certes, Je vais établir sur la terre un vicaire [sourate al-Baqara : verset 30] », depuis le jour où Il a créé Adam (paix sur lui) jusqu’à l’avènement de la Résurrection — ou quarante jours avant la Résurrection —, a établi pour les gens un calife qui soit Son vicaire sur la terre et qui prenne en charge les affaires des gens."
+        },
+        {
+          "type": "p",
+          "text": "La terre n’a jamais été dépourvue de la preuve de Dieu ; que cette preuve fût manifeste et connue, ou craintive, cachée et inconnue, afin que la preuve de Dieu soit parachevée contre les gens et qu’ils ne puissent dire :"
+        },
+        {
+          "type": "p",
+          "text": "« Tu ne nous as pas établi d’imam ni de guide auprès duquel nous puissions apprendre Tes prescriptions et Tes devoirs, et par lequel nous puissions être délivrés de l’ignorance. »"
+        },
+        {
+          "type": "p",
+          "text": "Bien plus, la preuve de Dieu — dont la puissance est suprême et la démonstration manifeste et vigoureuse — est toujours une preuve parfaite et décisive ; car Dieu (le Très-Haut) peut dire :"
+        },
+        {
+          "type": "p",
+          "text": "« J’ai établi pour vous, en chaque époque et en chaque contrée, une preuve manifeste et un argument solide, et Je vous ai ordonné d’apprendre de lui les connaissances de la religion, les principes de la doctrine, ainsi que les prescriptions et les devoirs — qu’il s’agisse des affaires religieuses, mondaines et eschatologiques, ou des affaires extérieures et intérieures, formelles et spirituelles —, de ne point négliger son commandement et de ne point faire preuve de légèreté à son égard. »"
+        },
+        {
+          "type": "p",
+          "text": "Ô Dieu, prie sur Muhammad et sur la famille de Muhammad, et hâte leur délivrance."
+        }
+      ]
+    },
+    {
+      "id": "ch-002",
+      "title": "2- Réfutation du déni de la Preuve présente durant l'occultation",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10724",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Par conséquent, si quelqu’un parmi les gens de notre époque dit : « À notre époque, il n’existe pas de preuve manifeste et éloquente qui soit présente, observable et perceptible », sa parole est vaine et déchue de tout degré de crédit et de confiance."
+        },
+        {
+          "type": "p",
+          "text": "Car le Prophète de Dieu (paix et bénédictions sur lui et les siens), au moment de son martyre, a confié à sa communauté des devoirs que sa communauté, objet de sa miséricorde, était contrainte d’accomplir et de suivre."
+        },
+        {
+          "type": "p",
+          "text": "De même, Amir al-Mu'minin (que la prière de Dieu soit sur lui) et les autres exécuteurs testamentaires purs et immaculés de celui-ci (que les prières de Dieu soient sur eux) en furent ainsi ; chacun d’eux, en son temps, fut la preuve manifeste et décisive de Dieu sur l’ensemble des gens."
+        },
+        {
+          "type": "p",
+          "text": "Chaque fois que venait le temps du martyre de l’un d’eux, il ordonnait à son peuple et à ses partisans d’accomplir des devoirs dont ils n’avaient d’autre choix que de les suivre."
+        },
+        {
+          "type": "p",
+          "text": "Cette succession se poursuivit jusqu’à ce que l’affaire parvînt au noble Imam et preuve du Vrai sur toutes les créatures, à savoir l’Imam Hasan al-‘Askarî (paix sur lui)."
+        },
+        {
+          "type": "p",
+          "text": "Lorsque son martyre advint à son tour, il ordonna à ses partisans et à ses gens de s’acquitter de leurs devoirs et leur désigna la preuve de Dieu sur la terre et son successeur parmi Ses serviteurs après lui, à savoir son fils Muḥammad ibn Hasan al-‘Askarî (que les prières de Dieu soient sur eux deux)."
+        },
+        {
+          "type": "p",
+          "text": "Il accéda à l’imamat et à la wilâya alors qu’il n’avait que quatre ans ; à l’instar de Jésus et de Jean (paix sur eux deux), dont Dieu élut chacun d’eux à la prophétie durant l’enfance."
+        },
+        {
+          "type": "p",
+          "text": "Ô Dieu, prie sur Muhammad et sur la famille de Muhammad, et hâte leur délivrance."
+        }
+      ]
+    },
+    {
+      "id": "ch-003",
+      "title": "3- Récit de la présentation de l'Imam du Temps (aj) à quarante personnes",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10770",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Ainsi qu’il a été rapporté selon un récit à isnâd authentique, d’après le cheikh digne de confiance, Muhammad ibn ‘Uthmân al-‘Umarî (que son secret soit sanctifié), qui a dit :"
+        },
+        {
+          "type": "p",
+          "text": "Abû Muhammad, l’Imam Hasan ibn ‘Alî (paix sur eux deux), alors que nous étions dans sa demeure, nous montra son fils. Nous étions quarante personnes. Il dit :"
+        },
+        {
+          "type": "p",
+          "text": "« Celui-ci est votre Imam après moi et mon successeur sur vous. Obéissez-lui et ne vous dispersez pas dans votre religion après moi, sans quoi vous périrez. Sachez qu’après ce jour vous ne le verrez plus. »"
+        },
+        {
+          "type": "p",
+          "text": "Les rapporteurs disent : « Nous sortîmes de chez lui, et il ne s’écoula que peu de jours avant qu’Abû Muhammad (paix sur lui) n’atteignît le martyre. »"
+        },
+        {
+          "type": "p",
+          "text": "Source : Kamâl al-Dîn wa Tamâm al-Ni‘ma : vol. 2, p. 435, h. 2."
+        },
+        {
+          "type": "p",
+          "text": "En ce moment, l’Imam des humains et des djinns, le Maître de l’Époque et du Temps, Muḥammad ibn Hasan — que la bénédiction de Dieu soit sur lui et sur ses pères purs —, accéda à l’imamat, et les dépôts de la prophétie et de la wilâya lui furent confiés. Il devint le calife de Dieu sur la terre et Sa preuve sur Ses serviteurs."
+        },
+        {
+          "type": "p",
+          "text": "Celui-ci (que Dieu hâte sa délivrance), par crainte d’être tué, se dissimulait des violents de l’impiété et des souverains oppresseurs. Certains de ses partisans, de ses amis et de ses chiites avaient l’honneur de se présenter à lui en secret et en cachette ; et d’autres ne trouvaient aucun moyen de parvenir jusqu’à sa présence."
+        },
+        {
+          "type": "p",
+          "text": "C’est pourquoi ils s’adressaient à celui qui avait la possibilité d’avoir l’honneur de se présenter devant l’Imam, lui confiaient leurs besoins et leurs demandes, et recevaient leur réponse."
+        },
+        {
+          "type": "p",
+          "text": "Cette situation se poursuivit ainsi jusqu’à ce que fût émis, de la part du Saint Lieu, ce message pour eux :"
+        },
+        {
+          "type": "p",
+          "text": "Ô Dieu, prie sur Muhammad et sur la famille de Muhammad, et hâte leur délivrance."
+        }
+      ]
+    },
+    {
+      "id": "ch-004",
+      "title": "4- La délégation spéciale et Uthman ibn Sa'id al-Amri",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10784",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Mais désormais l’épreuve et la difficulté se sont aggravées. Je vous ai établi quelqu’un vers qui vous référer dans vos besoins et dont vous acceptiez la parole ; ce qu’il dit, il le dit de ma part, et ce qu’il vous transmet, il le transmet de ma part."
+        },
+        {
+          "type": "p",
+          "text": "Il s’agit du cheikh digne de confiance et sûr, ʿUthmān b. Saʿīd al-ʿAmrī (que Dieu l’agrée) ; celui-là même qui fut le représentant de l’Imam ʿAlī al-Naqī et de l’Imam al-Ḥasan al-ʿAskarī (paix sur eux)."
+        },
+        {
+          "type": "p",
+          "text": "Ce cheikh digne de confiance assuma ensuite la charge de représentation de la Preuve de Dieu (que Dieu hâte son soulagement et facilite sa sortie), et il en porta la responsabilité durant environ six ans, jusqu’à ce que Dieu (le Très-Haut) le rappelle de ce monde ; cet événement eut lieu en l’an 267 de l’Hégire."
+        },
+        {
+          "type": "p",
+          "text": "Après lui, son successeur, son fils aîné, le cheikh digne de confiance et éminent, Muḥammad b. ʿUthmān, assuma cette responsabilité et toutes les affaires lui furent confiées. Il fut durant environ cinquante ans la référence des chiites et le refuge de la communauté, jusqu’à ce que Dieu l’appelât à la demeure éternelle."
+        },
+        {
+          "type": "p",
+          "text": "Selon le récit des « ʿAwālim », cet événement eut lieu à la fin de Jumādā al-Ūlā de l’an 305 de l’Hégire, et selon un autre récit, il eut lieu en l’an 304 de l’Hégire."
+        },
+        {
+          "type": "p",
+          "text": "Après cela, cette charge passa à l’auguste et noble cheikh, Ḥusayn b. Rūḥ al-Nawbakhtī. Il occupa la fonction de représentation durant environ vingt et un ans, jusqu’à ce que Dieu le fît entrer dans Son vaste paradis, au mois de Shaʿbān de l’an 326 de l’Hégire."
+        },
+        {
+          "type": "p",
+          "text": "Après cela, cette responsabilité fut confiée à Abū l-Ḥasan Muḥammad b. ʿAlī al-Samarrī. Lorsque le moment de son décès approcha, ce noble rescrit fut émis pour lui de la part de la Sainte Instance (que nos âmes lui soient sacrifiées) :"
+        },
+        {
+          "type": "p",
+          "text": "Comme il est rapporté dans le livre « al-Iḥtijāj » :"
+        },
+        {
+          "type": "p",
+          "text": "Au nom de Dieu, le Tout Miséricordieux, le Très Miséricordieux."
+        },
+        {
+          "type": "p",
+          "text": "Ô ʿAlī b. Muḥammad al-Samarrī ! Que Dieu amplifie la récompense de tes frères dans l’épreuve que constitue ta perte ; car tu quitteras ce monde dans six jours. Mets donc de l’ordre dans tes affaires et ne désigne par testament aucun successeur après ton décès, car l’Occultation complète est survenue, et il n’y aura d’apparition qu’après la permission de Dieu (le Très-Haut). Et cela n’aura lieu qu’après l’écoulement d’un long temps, l’endurcissement des cœurs et l’emplissement de la terre d’injustice."
+        },
+        {
+          "type": "p",
+          "text": "Bientôt, il viendra parmi mes chiites des gens qui prétendront avoir eu une vision [et une rencontre avec l’Imam]. Sachez-le ! Quiconque prétend avoir eu une vision avant la sortie du Sufyānī (que la malédiction de Dieu soit sur lui) et la survenue du Cri, est un menteur calomniateur."
+        },
+        {
+          "type": "p",
+          "text": "Et il n’y a de force ni de puissance qu’en Dieu, le Sublime, le Grand."
+        },
+        {
+          "type": "p",
+          "text": "Source : al-Iḥtijāj, Cheikh al-Ṭabrisī : vol. 2, p. 297."
+        },
+        {
+          "type": "p",
+          "text": "Ô Dieu, prie sur Muḥammad et la famille de Muḥammad, et hâte leur soulagement."
+        }
+      ]
+    },
+    {
+      "id": "ch-005",
+      "title": "5- Fin de la délégation d'Ali ibn Muhammad al-Samuri",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10805",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "... Et ainsi qu’il en fut comme l’Imam (paix sur lui) l’avait ordonné, il en alla de même pour ʿAlī b. Muḥammad al-Samarrī (que Dieu l’agrée) ; il (que Dieu sanctifie son âme) décéda après l’écoulement de six jours du mois de Shaʿbān de l’an 329 de l’Hégire, selon le récit d’Ibn. Ṭāwūs, et à la mi-Shaʿbān de l’an 329 de l’Hégire, selon le récit de l’auteur des « ʿAwālim », ou en l’an 328 de l’Hégire, selon le récit de l’auteur de « Madīnat al-Maʿājiz »."
+        },
+        {
+          "type": "p",
+          "text": "Et al-Samarrī — selon un récit de Muḥammad b. Yaʿqūb as-Kulaynî — écrivit à la Sainte Instance et demanda à ce Maître un linceul afin de savoir quand son décès surviendrait. Un rescrit fut émis de la part de ce Maître, dans lequel il était dit :"
+        },
+        {
+          "type": "p",
+          "text": "« Tu en auras besoin en l’an 81 de l’Hégire. »"
+        },
+        {
+          "type": "p",
+          "text": "Le linceul lui parvint un mois avant son décès, et al-Samarrī quitta ce monde le jour même que l’Imam avait annoncé."
+        },
+        {
+          "type": "p",
+          "text": "L’Occultation mineure dura 74 ans. Durant cette période, des devoirs et des instructions suffisantes et claires furent progressivement émis par la Sainte Instance, afin de servir de guide d’action à tous ceux qui naîtront durant la période de l’Occultation complète, jusqu’au moment où le soleil de l’apparition de ce Maître (que les prières de Dieu soient sur lui) se lèvera à l’horizon de la miséricorde divine."
+        },
+        {
+          "type": "p",
+          "text": "Des instructions particulières furent également émises, en plus des devoirs qui étaient restés en héritage des pères infaillibles de ce Maître (paix sur eux) et dont l’accomplissement est nécessaire et incontournable pour quiconque atteint la période de l’Occultation majeure."
+        },
+        {
+          "type": "p",
+          "text": "Ô Dieu, prie sur Muḥammad et la famille de Muḥammad, et hâte leur soulagement."
+        }
+      ]
+    },
+    {
+      "id": "ch-006",
+      "title": "6- Directive de l'Imam al-Hadi (as) pour l'ère de l'occultation",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10819",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "... Et parmi celles-ci figurent les instructions qu’ont émises les nobles pères de ce Maître (que les prières de Dieu soient sur eux tous). Parmi elles se trouve un récit rapporté dans le livre al-Iḥtijāj, de l’Imam ʿAlī b. Muḥammad al-Hādī (paix sur lui), qui a dit :"
+        },
+        {
+          "type": "p",
+          "text": "« Si, après l’Occultation de votre Qāʾim, il ne restait pas de savants appelant les gens vers lui, les guidant vers lui, défendant sa religion par les preuves et les arguments divins, et sauvant les serviteurs faibles de Dieu des pièges de Satan (que la malédiction de Dieu soit sur lui) et de ses partisans rebelles, ainsi que des pièges des Nāṣibites, il ne resterait personne sans se détourner de la religion de Dieu."
+        },
+        {
+          "type": "p",
+          "text": "Mais ces savants sont ceux qui tiennent les rênes des cœurs des chiites faibles, de même que le capitaine du navire en tient le gouvernail. Ce sont eux les meilleurs des hommes auprès de Dieu (Tout-Puissant et Majestueux). »"
+        },
+        {
+          "type": "p",
+          "text": "Source : al-Iḥtijāj : vol. 2, p. 260."
+        },
+        {
+          "type": "p",
+          "text": "Ô Dieu, prie sur Muḥammad et la famille de Muḥammad, et hâte leur soulagement."
+        }
+      ]
+    },
+    {
+      "id": "ch-007",
+      "title": "7- Rescrit de l'Imam du Temps (aj) à Ishaq ibn Ya'qub",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10837",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "... et parmi elles figurent les instructions que l'Imam (qu'Allah (le Très-Haut) hâte son allègement) a données aux gens afin que, durant la période de la Grande Occultation, ils demeurent attachés aux principes et aux branches de leur religion et observent la manière d'agir selon elles. Cela est rapporté dans le tawqî' émis en réponse aux questions d'Ishâq b. Ya'qûb (que la miséricorde d'Allah soit sur lui), adressé à Muhammad b. 'Uthmân (qu'Allah soit satisfait d'eux deux), et transmis dans le livre al-Ihtijâj ainsi que dans d'autres ouvrages fiables auprès des Imamites, en ces termes :"
+        },
+        {
+          "type": "p",
+          "text": "« Quant aux événements et aux faits nouveaux qui surviennent, référez-vous aux rapporteurs de nos hadiths ; car ils sont mon argument contre vous, et je suis l'argument de Dieu contre eux. »"
+        },
+        {
+          "type": "p",
+          "text": "Sources : - al-Ihtijâj : t. 2, p. 283."
+        },
+        {
+          "type": "p",
+          "text": "- al-Kharâ'ij wa-l-Jarâ'ih : t. 3, p. 1114."
+        },
+        {
+          "type": "p",
+          "text": "- al-Ghayba, at-Tûsî : p. 291."
+        },
+        {
+          "type": "p",
+          "text": "Comme vous le voyez, lui (paix sur lui), dans les événements et les questions survenant durant la période de la Grande Occultation, nous a ordonné de nous référer aux rapporteurs des hadiths (*) des Gens de la Maison (paix sur eux) ; ceux qui sont familiers des indications cachées et des intentions de leurs paroles, et qui comprennent correctement leurs sciences et leurs desseins (que la paix de Dieu soit sur eux). Et il a fait d'eux son argument contre nous."
+        },
+        {
+          "type": "p",
+          "text": "Ainsi, quiconque se réfère à eux dans ses affaires religieuses sera sauvé ; quiconque s'oppose à eux périra ; et quiconque se détourne d'eux s'est, en vérité, détourné de l'argument de Dieu, et ne trouvera en fin de compte rien d'autre que la perdition qui l'attende."
+        },
+        {
+          "type": "p",
+          "text": "Note :"
+        },
+        {
+          "type": "p",
+          "text": "(*) - Par « rapporteurs du hadith », on entend les chiites des Gens de la Maison qui possèdent la connaissance et la maîtrise des sciences et des enseignements de la religion et de l'école des Gens de la Maison ; on ne peut donc les restreindre à une classe sociale portant un uniforme particulier constitué du 'abâ', du turban, de la labâda, du qabâ' et de la dashdâsha."
+        },
+        {
+          "type": "p",
+          "text": "Ô Allah, prie sur Muhammad et sur la Famille de Muhammad, et hâte leur allègement."
+        }
+      ]
+    },
+    {
+      "id": "ch-008",
+      "title": "8- Veiller sur l'âme en présence de l'Imam de l'Époque (aj)",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10855",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Acquérir et instaurer l'état de vigilance devant l'Imam de l'Époque (que nos âmes lui soient sacrifiées). Sachez que l'une des obligations les plus difficiles et les plus lourdes qui incombent à l'homme à l'époque de l'Occultation de l'Imam de l'Époque est l'état de vigilance de l'âme devant l'Imam de l'Époque."
+        },
+        {
+          "type": "p",
+          "text": "Le sens de cette vigilance est que l'homme considère son Imam dans tous ses comportements et ses actes, dans toutes ses œuvres et ses paroles, et sache avec certitude que, où qu'il soit, il est avec lui et ne néglige pas un seul instant son état."
+        },
+        {
+          "type": "p",
+          "text": "Suppose que tu aies un maître et un guide spirituel qui, par des exercices ascétiques difficiles et nombreux, soit parvenu aux stations divines et ait pris connaissance de beaucoup de tes états intérieurs et imaginatifs. Tu as été quelque temps son compagnon familier. Par Dieu, considère comment, en un tel état, tu te montreras vigilant à son égard dans ta conduite et tes paroles, tant en apparence qu'en secret ; et comment tu te maîtriseras afin que rien ne t'échappe qui soit contraire aux convenances ou discordant avec la voie et l'habitude qui lui agréent, que ce soit en t'asseyant ou en te levant, dans la conduite, le boire et le manger, la prière et l'adoration, ou encore dans la présence du cœur, aussi bien en son absence et son éloignement qu'en sa présence et sous son regard."
+        },
+        {
+          "type": "p",
+          "text": "Vois aussi comment, que ce soit par inclination ou par contrainte, tu te portes à choisir les nobles caractères et les œuvres louables, et tu t'éloignes des conduites blâmables, par crainte qu'un acte contraire à son gré, en apparence ou en secret, ne t'échappe, et que tu ne sois alors l'objet de son blâme et de sa réprobation, ou qu'il ne se détourne de toi, ne renonce à ta compagnie et à ton commerce, ou que ta place auprès de lui ne s'abaisse."
+        },
+        {
+          "type": "p",
+          "text": "Ô Allah, prie sur Muhammad et sur la Famille de Muhammad, et hâte leur allègement."
+        }
+      ]
+    },
+    {
+      "id": "ch-009",
+      "title": "9- L'insouciance des gens face à la connaissance qu'a l'Imam de leur état",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10871",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Par Dieu, la plupart des gens de notre temps n'accordent pas à l'Imam de leur époque (que les âmes des mondes lui soient sacrifiées) la place et l'attention qu'ils accordent à un tel guide spirituel. Ils pensent qu'il n'a pas connaissance de leurs états extérieurs et de leurs conditions intérieures ; car, à leurs yeux, l'Imam (paix sur lui) est voilé à leurs regards par d'épais voiles et par les troubles de leurs yeux, et demeure emprisonné derrière le rideau de l'Occultation. Alors qu'il est présent dans les villes et les contrées, observateur des pensées et des idées, bien qu'il soit absent des regards."
+        },
+        {
+          "type": "p",
+          "text": "Dans son noble tawqî' adressé au Shaykh sadîd, son éminence le Shaykh Mufîd (que la satisfaction d'Allah (le Très-Haut) soit sur lui), il a dit : « Nous avons une connaissance englobante de vos nouvelles et de vos états, et aucune de vos nouvelles ne nous demeure cachée. »"
+        },
+        {
+          "type": "p",
+          "text": "Et"
+        },
+        {
+          "type": "p",
+          "text": "en un autre endroit, il a dit : « Nous ne négligeons pas votre vigilance et la prise en charge de votre état, et nous ne vous oublions pas ; et s'il n'en était pas ainsi, les malheurs et les épreuves s'abattraient sur vous et vos ennemis vous anéantiraient. » (1) De même, dans l'invocation du treizième jour du mois béni de Ramadan, il a été dit à son sujet :",
+          "footnotes": [
+            {
+              "ref": "1",
+              "text": "al-Ihtijâj : t. 2, p. 323."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "« ... Ô Dieu, prie sur Muhammad et la famille de Muhammad, et écarte de Ton Wali et de Ton Calife, Ta langue, celui qui se dresse par Ton équité, celui qui magnifie Ton caractère sacré, celui qui exprime Ton droit, celui qui prononce Ton jugement, Ton œil voyant, Ton oreille entendante, le témoin de Tes serviteurs et Ton argument sur Tes créatures... »"
+        },
+        {
+          "type": "p",
+          "text": "« ... Ô Dieu, prie sur Muhammad et la famille de Muhammad, et défends et protège Ton Wali et Ton Calife, Ta langue, celui qui se dresse par Ton équité, celui qui magnifie Ton caractère sacré, celui qui exprime le droit de Ta part, celui qui prononce Ton jugement, Ton œil voyant, Ton oreille entendante, Ton témoin sur Tes serviteurs et Ton argument sur Tes créatures... ». (2)",
+          "footnotes": [
+            {
+              "ref": "2",
+              "text": "Iqbal al-A'mal [ancienne édition] : vol. 1, p. 144."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Malgré cela, ils s'imaginent que leur Imam (que Dieu hâte son soulagement) ne sait pas à quoi ils s'occupent, comment ils passent les jours et les nuits de leur vie, et à quels jeux et divertissements ils se sont attachés et trouvent leur consolation."
+        },
+        {
+          "type": "p",
+          "text": "C'est pourquoi l'on voit combien ils font preuve de négligence et d'insouciance à son égard, et ne lui rendent pas son droit comme il se doit. Ils lui désobéissent par toutes sortes de péchés, et vont même jusqu'à le peiner par diverses formes de nuisances. Ils commettent des actes qui provoquent son détournement et sont cause de son affliction et de son aversion. À chaque heure et à chaque instant, des actes laids, des comportements blâmables et des mœurs basses et répréhensibles émanent d'eux, qui causent tristesse et chagrin à leur Imam."
+        },
+        {
+          "type": "p",
+          "text": "Malgré tout cela, ils se comptent parmi ses partisans et ses chiites, et parmi les gens de son amour et de sa wilaya, et prétendent à l'amour, à l'affection, au chiisme et au sacrifice sur sa voie. Ils n'ont honte ni devant Dieu, ni devant le Prophète, ni devant les Imams, ni devant leur Imam du Temps (que la paix et les bénédictions de Dieu soient sur eux tous), et s'imaginent que leur Imam ignore leurs actes laids et qu'il agrée leurs comportements blâmables."
+        },
+        {
+          "type": "p",
+          "text": "Sources : Ô Dieu, prie sur Muhammad et la famille de Muhammad et hâte leur soulagement."
+        }
+      ]
+    },
+    {
+      "id": "ch-010",
+      "title": "10- Effets et stations de la vigilance envers l'Imam du Temps (aj)",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10890",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "En somme, si tu observes cette vigilance devant ton Imam et dans tous les aspects de ta vie, tu atteindras des stations auxquelles aucun être humain n'a même jamais songé. Alors, il n'émanera de toi rien d'autre que ce qui lui agrée ; et son agrément est l'agrément de Dieu le Tout Miséricordieux, que Sa majesté soit exaltée."
+        },
+        {
+          "type": "p",
+          "text": "Sache donc avec certitude qu'aucun des awliya de Dieu n'a atteint le moindre degré, et qu'aucun des sincères n'est parvenu au rang de la sincérité, si ce n'est par la bénédiction de la vigilance. Il convient donc et il est digne que tu connaisses les devoirs qui t'incombent et que tu te surveilles toi-même dans tous tes états et dans tes comportements intérieurs et extérieurs."
+        },
+        {
+          "type": "p",
+          "text": "Et"
+        },
+        {
+          "type": "p",
+          "text": "avec la certitude que l'Imam (paix sur lui) est témoin de tous tes actes, de tes comportements et de tes paroles, et qu'il ne s'absente jamais de ton état, fût-ce un seul instant."
+        },
+        {
+          "type": "p",
+          "text": "De plus, tes actes, au cours de la semaine, chaque lundi et chaque jeudi, ou bien chaque jour, sont présentés à ton Imam ; ils sont également présentés au noble Prophète (paix et bénédictions sur lui et les siens), aux autres Imams de la guidance et à de nombreux anges du Tout Miséricordieux (que les bénédictions de Dieu soient sur eux tous), et ils prennent connaissance des bonnes et des mauvaises actions de tes œuvres, ainsi qu'il a été rapporté dans Wasa'il al-Shi'a :"
+        },
+        {
+          "type": "p",
+          "text": "« Les actes des serviteurs sont présentés au Messager de Dieu (paix et bénédictions sur lui et les siens) et aux Imams (paix sur eux), chaque jour, leurs bons comme leurs mauvais. Prenez donc garde. Et cela est la parole de Dieu (Tout-Puissant et Majestueux) : “Et dis : Œuvrez, car Dieu verra votre œuvre, ainsi que Son Messager et les croyants.” »"
+        },
+        {
+          "type": "p",
+          "text": "« Les actes des serviteurs, pieux et pervers, sont présentés chaque jour au Messager de Dieu et aux Imams de la guidance (paix sur eux) ; prenez donc garde. Et telle est la parole de Dieu : “Et dis : Œuvrez, car Dieu verra votre œuvre, ainsi que Son Messager et les croyants [sourate al-Tawba : verset 105]”. »"
+        },
+        {
+          "type": "p",
+          "text": "Source : Wasa'il al-Shi'a : vol. 16, p. 109, hadith [21109] 8."
+        },
+        {
+          "type": "p",
+          "text": "Ô Dieu, prie sur Muhammad et la famille de Muhammad et hâte leur soulagement."
+        }
+      ]
+    },
+    {
+      "id": "ch-011",
+      "title": "11- Texte arabe du récit de Muhammad ibn Uthman al-Amri",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10898",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Ainsi qu'il a été rapporté dans un récit à l'isnâd authentique du cheikh digne de confiance, Muhammad ibn 'Uthman al-'Umari (que son secret soit sanctifié), qui a dit :"
+        },
+        {
+          "type": "p",
+          "text": "Muhammad ibn 'Uthman al-'Umari (que Dieu soit satisfait de lui) dit : Ils dirent : Abou Muhammad al-Hasan ibn Ali (paix sur lui) nous a présenté [son fils] alors que nous étions dans sa demeure, et nous étions quarante hommes. Il dit : « Celui-ci est votre Imam après moi et mon calife sur vous. Obéissez-lui et ne vous divisez pas après moi dans vos religions, car vous péririez. Sachez que vous ne le verrez plus après ce jour-ci. » Ils dirent : Nous sortîmes de chez lui, et il ne s'écoula que quelques jours avant qu'Abou Muhammad (paix sur lui) ne décède."
+        },
+        {
+          "type": "p",
+          "text": "« Abou Muhammad, l'Imam al-Hasan ibn Ali (paix sur eux), alors que nous étions dans sa demeure, nous montra son fils [son successeur]. Nous étions quarante hommes. L'Imam dit alors :"
+        },
+        {
+          "type": "p",
+          "text": "« Celui-ci est votre Imam après moi et mon successeur sur vous. Obéissez-lui et ne vous divisez pas après moi dans votre religion, car vous péririez. Sachez qu'après ce jour, vous ne le verrez plus. »"
+        },
+        {
+          "type": "p",
+          "text": "Les rapporteurs disent : « Nous sortîmes de chez lui, et peu de jours s'écoulèrent avant qu'Abû Muhammad (paix sur lui) n'atteignît le martyre. »"
+        },
+        {
+          "type": "p",
+          "text": "Source : Kamâl al-Dîn wa Tamâm al-Ni'ma, vol. 2, p. 435, hadith 2."
+        },
+        {
+          "type": "p",
+          "text": "À ce moment-là, l'Imam des humains et des djinns, le Maître de l'époque et du temps, Muḥammad b. al-Ḥasan — que la paix de Dieu soit sur lui et sur ses pères purs — accéda à l'Imamat, et les dépôts de la prophétie et de la walâya lui furent confiés. Il devint le calife de Dieu sur la terre et Sa preuve sur Ses serviteurs."
+        },
+        {
+          "type": "p",
+          "text": "Par crainte d'être tué, il se dissimulait aux tyrans de la mécréance et aux souverains oppresseurs. Certains de ses partisans, de ses amis et de ses chiites avaient l'honneur de se présenter devant lui en secret et de manière cachée ; d'autres ne trouvaient aucun moyen de parvenir jusqu'à sa présence."
+        },
+        {
+          "type": "p",
+          "text": "C'est pourquoi ils s'adressaient à celui qui avait la possibilité d'avoir l'honneur de se présenter devant l'Imam, lui confiaient leurs besoins et leurs demandes, et recevaient leur réponse."
+        },
+        {
+          "type": "p",
+          "text": "Cette situation se poursuivit jusqu'à ce que ce message fût émis pour eux depuis la Demeure sacrée :"
+        },
+        {
+          "type": "p",
+          "text": "Ô Dieu, prie sur Muḥammad et la famille de Muḥammad, et hâte leur délivrance."
+        }
+      ]
+    },
+    {
+      "id": "ch-012",
+      "title": "12- Atteindre la station de l'intimité et de l'amour pour l'Imam",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10921",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Dans l'acquisition du rang de sincérité et de certitude à l'égard de l'Imam (que nos âmes soient sacrifiées pour lui), lorsque tu t'es astreint à la vigilance, que tu t'y es attaché, que tu en as parcouru les voies et que tu y as persévéré, il en résulte nécessairement pour toi le rang de l'intimité et de l'absorption, et ton cœur s'abreuve de l'amour de l'Imam, de ton maître et de ton seigneur. En ce moment, ton amour doit provenir du plus profond de ton cœur..."
+        },
+        {
+          "type": "p",
+          "text": "et"
+        },
+        {
+          "type": "p",
+          "text": "tu dois t'anéantir dans l'amour et la walâya de ton Imam au point de ressembler à un fer incandescent, dont les effets du feu apparaissent en raison de son contact et de sa proximité avec le feu."
+        },
+        {
+          "type": "p",
+          "text": "Et"
+        },
+        {
+          "type": "p",
+          "text": "garde-toi d'être menteur dans son amour ; et prends garde de ne pas être, dans son amour, semblable à celui dont Sayyid Ibn Ṭâwûs (que son secret soit sanctifié) a fait mention dans le livre Kashf al-Maḥajja, lorsqu'il dit à son fils :"
+        },
+        {
+          "type": "p",
+          "text": "« Ô mon fils Muḥammad ! Et toi aussi, mon frère, et quiconque mettra la main sur ce livre que j'ai écrit ; je te recommande d'être véridique dans ta conduite et dans tes rapports avec Dieu (Tout-Puissant et Majestueux) et avec Son Messager (paix et bénédictions sur lui et les siens), et de préserver le testament qu'ils ont laissé au sujet de ce dont ils ont annoncé la bonne nouvelle concernant l'apparition de notre Maître al-Mahdî (paix sur lui) ; car j'ai trouvé, dans les paroles et les actes de beaucoup de gens au sujet du hadith et du discours relatifs à lui, une contradiction à bien des égards avec leur croyance et leur conviction véritables. »"
+        },
+        {
+          "type": "p",
+          "text": "Quelques points :"
+        },
+        {
+          "type": "p",
+          "text": "1) La « murâqaba » signifie ici la vigilance constante sur soi-même et sur sa conduite face à Dieu."
+        },
+        {
+          "type": "p",
+          "text": "2) L'« istighrâq » signifie l'immersion et l'absorption profonde dans l'état d'intimité et d'attention spirituelle envers l'Imam (que les bénédictions de Dieu soient sur lui)."
+        },
+        {
+          "type": "p",
+          "text": "3) « T'anéantir » signifie l'effacement de l'égoïsme et de la complaisance envers soi-même dans l'amour et la walâya de l'Imam."
+        },
+        {
+          "type": "p",
+          "text": "4) La comparaison avec le « ḥadîda muḥmâh » désigne un fer devenu rouge et fondu sous l'effet d'une chaleur intense, et qui manifeste en lui les effets du feu ; le sens est que l'amour véritable de l'Imam de l'époque (que Dieu hâte sa délivrance) doit agir sur l'être humain de telle sorte que ses effets apparaissent dans sa conduite et dans ses états."
+        },
+        {
+          "type": "p",
+          "text": "Ô Dieu, prie sur Muḥammad et la famille de Muḥammad, et hâte leur délivrance."
+        }
+      ]
+    },
+    {
+      "id": "ch-013",
+      "title": "13- Critique de l'indifférence face au retard de l'apparition de l'Imam",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10933",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "J'ai constaté que si quelqu'un qui croit en son Imamat perd un cheval, un dirham ou un dinar, sa pensée et son apparence sont occupées à la recherche de cette chose perdue, et qu'il déploie tous ses efforts pour la retrouver ; mais je n'ai pas vu qu'il ait autant de souci et de préoccupation pour le retard de ce grand personnage à réformer l'islam et la foi et à extirper la racine des mécréants et des gens de la transgression, qu'il n'en a d'attachement et d'inclination pour ces choses insignifiantes !"
+        },
+        {
+          "type": "p",
+          "text": "Comment donc quelqu'un qui possède de telles qualités peut-il croire qu'il a connu le droit de Dieu (Tout-Puissant et Majestueux) et le droit de Son Messager (paix et bénédictions sur lui et les siens), et qu'il croit en l'Imamat de Sâḥib al-Zamân (que les bénédictions de Dieu soient sur lui) avec l'amour et la walâya ultimes envers sa noble station, ainsi qu'il le prétend ?!"
+        },
+        {
+          "type": "p",
+          "text": "J'ai vu quelqu'un qui disait croire que la direction et l'autorité de l'Imam sont obligatoires, que son apparition est nécessaire et que les prescriptions de son Imamat doivent être mises en œuvre ; mais si l'un de ceux qui prétendaient être ennemis de son Imamat, parmi les sultans et les gouvernants, se tournait vers lui et le comblait de sa bienveillance et de ses faveurs, sa pensée et son cœur s'attachaient à la survie de ce sultan, et cela même le détournait de la demande de l'apparition du Mahdî (paix sur lui), ainsi que de ce qui lui incombait, à savoir le souhait de la destitution de ce gouvernant bienfaisant envers lui."
+        },
+        {
+          "type": "p",
+          "text": "J'ai vu quelqu'un qui prétendait considérer comme obligatoire de se réjouir de sa joie et de s'attrister de sa tristesse (que les bénédictions de Dieu soient sur lui)."
+        },
+        {
+          "type": "p",
+          "text": "Il disait encore : il croit que tout ce qui est en ce monde a été pris des mains du Mahdi, et que les gens et les rois le lui ont usurpé ; pourtant, je ne le vois pas aussi affecté par ce pillage et cette rapine que lorsqu’un sultan lui prend un dirham ou un dinar, ou lui enlève un bien, des propriétés ou des richesses."
+        },
+        {
+          "type": "p",
+          "text": "Où donc est cet état, et où sont la gravité, la connaissance de Dieu (Tout-Puissant et Majestueux), de Son Messager (paix et bénédictions sur lui et les siens) et la connaissance des dépositaires de Son testament (que les prières de Dieu soient sur eux tous) ?!"
+        },
+        {
+          "type": "p",
+          "text": "Ô Dieu, prie sur Muhammad et sur la famille de Muhammad, et hâte leur délivrance."
+        }
+      ]
+    },
+    {
+      "id": "ch-014",
+      "title": "14- Constance et modération dans la station de l'intimité et de la sincérité",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10949",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Lorsque tu parviens à ce rang — c’est-à-dire au rang de l’intimité et de l’absorption — tu ne dois point te montrer négligent dans ton affaire ni inattentif à ton propre état ; de peur que certaines causes extérieures ou intérieures ne provoquent ta séparation et ta rupture d’avec cet état, et que ce rang ne s’efface de toi. Bien plutôt, il te faut nécessairement persévérer dans la constance et l’équilibre, afin qu’une disposition sacrée et ferme s’établisse en ton être."
+        },
+        {
+          "type": "p",
+          "text": "Et"
+        },
+        {
+          "type": "p",
+          "text": "lorsque cette disposition s’est établie en toi, tu seras sincère et pur dans ton amour pour lui (que nos âmes soient sacrifiées pour lui), au point de t’anéantir dans son amour et de t’y dissoudre et disparaître."
+        },
+        {
+          "type": "p",
+          "text": "Car"
+        },
+        {
+          "type": "p",
+          "text": "cet état ne s’obtient pas par la seule parole et la seule langue ; pour qu’il advienne, il te faut nécessairement vider ton cœur de l’amour de tout autre que lui et l’orner de son amour, afin de ne point être du nombre de ceux au sujet desquels ton Imam (paix sur lui) a dit :"
+        },
+        {
+          "type": "p",
+          "text": "« Par Dieu, si Nous vous mettions à l’épreuve, Nous ne trouverions parmi vous personne dont l’amour pour Nous soit sincère. »"
+        },
+        {
+          "type": "p",
+          "text": "Sois plutôt du nombre de ceux au sujet desquels l’Imam a dit :"
+        },
+        {
+          "type": "p",
+          "text": "« Si je frappe le croyant sur le nez, il ne me prendra pas pour ennemi ; et si je donne de l’or et de l’argent à l’hypocrite, il ne m’aimera pas. »"
+        },
+        {
+          "type": "p",
+          "text": "Et"
+        },
+        {
+          "type": "p",
+          "text": "après que tu t’es astreint à la vigilance, que tu t’y es attaché, que tu en as bénéficié et en as joui — et quelle excellente grâce que la grâce de la vigilance — et que tu es devenu sincère et pur dans ton amour pour lui, il est inévitable que cet élixir rouge et ce soufre suprême circulent dans tous les membres de ton apparence et dans l’intérieur et le fond de ton être, et te rendent semblable à l’or pur et affiné."
+        },
+        {
+          "type": "p",
+          "text": "Alors il t’incombe de t’élever et de monter au rang de la certitude, et de déployer l’extrême de ta force et de ton effort pour acquérir ce rang, fût-ce à la mesure d’un poil ou d’un brin de laine."
+        },
+        {
+          "type": "p",
+          "text": "Et"
+        },
+        {
+          "type": "p",
+          "text": "le rang précédent ne parvient guère à sa perfection qu’avec l’adjonction du degré de la certitude. De même que ceux qui doutent sont rejetés et indésirables, de même celui qui tombe dans le doute et l’hésitation au sujet de la wilaya de l’Imam (que Dieu hâte sa délivrance) ne sera point de ceux que Dieu (Tout-Puissant et Majestueux), Son Messager et les Imams immaculés (paix sur eux) aiment."
+        },
+        {
+          "type": "p",
+          "text": "Ô Dieu, prie sur Muhammad et sur la famille de Muhammad, et hâte leur délivrance."
+        }
+      ]
+    }
+  ],
+  "title": "Les devoirs des créatures durant l’occultation de l’Imam (que la prière et la paix soient sur lui)"
+}
