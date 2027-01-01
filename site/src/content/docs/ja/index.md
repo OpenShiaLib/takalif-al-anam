@@ -6,7 +6,7 @@ prev: false
 next: false
 hero:
   title: "イマーム(祈りと平安あれ)の隠れにおける人々の義務"
-  tagline: "14 章 · 0 印刷ページ · 2 注"
+  tagline: "14 章 · 0 印刷ページ · 0 注"
   actions:
     - text: EPUBをダウンロード
       link: https://github.com/OpenShiaLib/takalif-al-anam/releases/latest/download/takalif-al-anam-ja.epub

@@ -6,7 +6,7 @@ prev: false
 next: false
 hero:
   title: "The Duties of Mankind in the Occultation of the Imam (may peace and blessings be upon him)"
-  tagline: "14 chapters · 0 print pages · 2 footnotes"
+  tagline: "14 chapters · 0 print pages · 0 footnotes"
   actions:
     - text: Download EPUB
       link: https://github.com/OpenShiaLib/takalif-al-anam/releases/latest/download/takalif-al-anam-en.epub

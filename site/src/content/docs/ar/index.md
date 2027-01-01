@@ -6,7 +6,7 @@ prev: false
 next: false
 hero:
   title: "تکالیف الأنام فی غیبة الإمام (عليه الصلاة والسلام)"
-  tagline: "14 فصلاً · 0 صفحة طباعية · 2 حاشية"
+  tagline: "14 فصلاً · 0 صفحة طباعية · 0 حاشية"
   actions:
     - text: تنزيل EPUB
       link: https://github.com/OpenShiaLib/takalif-al-anam/releases/latest/download/takalif-al-anam-ar.epub

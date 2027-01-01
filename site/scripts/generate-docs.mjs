@@ -354,8 +354,17 @@ function renderChapter(ch, index, lang) {
         }
         text = text.replace(/\((\d{1,3})\)/g, (m, ref) =>
           table.has(ref) ? `[^${table.get(ref)}]` : m);
-        lines.push(text);
-        lines.push('');
+        if (b.quote_lang === 'ar') {
+          lines.push('<div dir="rtl" lang="ar" class="eshia-ar-quote">');
+          lines.push('');
+          lines.push(text);
+          lines.push('');
+          lines.push('</div>');
+          lines.push('');
+        } else {
+          lines.push(text);
+          lines.push('');
+        }
         break;
       }
       default:

@@ -6,7 +6,7 @@ prev: false
 next: false
 hero:
   title: "Os Deveres das Pessoas durante a Ocultação do Imã (que as orações e a paz estejam sobre ele)"
-  tagline: "14 capítulos · 0 páginas impressas · 2 notas"
+  tagline: "14 capítulos · 0 páginas impressas · 0 notas"
   actions:
     - text: Baixar EPUB
       link: https://github.com/OpenShiaLib/takalif-al-anam/releases/latest/download/takalif-al-anam-pt.epub

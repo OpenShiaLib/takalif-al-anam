@@ -6,7 +6,7 @@ prev: false
 next: false
 hero:
   title: "ग़ैबत-ए-इमाम (उन पर दुरूद और शांति हो) में लोगों के कर्तव्य"
-  tagline: "14 अध्याय · 0 मुद्रित पृष्ठ · 2 टिप्पणियाँ"
+  tagline: "14 अध्याय · 0 मुद्रित पृष्ठ · 0 टिप्पणियाँ"
   actions:
     - text: EPUB डाउनलोड करें
       link: https://github.com/OpenShiaLib/takalif-al-anam/releases/latest/download/takalif-al-anam-hi.epub

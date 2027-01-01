@@ -6,7 +6,7 @@ prev: false
 next: false
 hero:
   title: "Kewajiban-Kewajiban Manusia pada Masa Kegaiban Imam (semoga salawat dan salam atasnya)"
-  tagline: "14 bab · 0 halaman cetak · 2 catatan"
+  tagline: "14 bab · 0 halaman cetak · 0 catatan"
   actions:
     - text: Unduh EPUB
       link: https://github.com/OpenShiaLib/takalif-al-anam/releases/latest/download/takalif-al-anam-id.epub

@@ -6,7 +6,7 @@ prev: false
 next: false
 hero:
   title: "Обязанности людей в эпоху сокрытия Имама (мир ему и благословение)"
-  tagline: "14 глав · 0 страниц печатного издания · 2 сносок"
+  tagline: "14 глав · 0 страниц печатного издания · 0 сносок"
   actions:
     - text: Скачать EPUB
       link: https://github.com/OpenShiaLib/takalif-al-anam/releases/latest/download/takalif-al-anam-ru.epub

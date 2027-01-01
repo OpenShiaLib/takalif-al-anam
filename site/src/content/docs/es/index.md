@@ -6,7 +6,7 @@ prev: false
 next: false
 hero:
   title: "Los deberes de la gente en la Ocultación del Imam (paz sea sobre él)"
-  tagline: "14 capítulos · 0 páginas impresas · 2 notas"
+  tagline: "14 capítulos · 0 páginas impresas · 0 notas"
   actions:
     - text: Descargar EPUB
       link: https://github.com/OpenShiaLib/takalif-al-anam/releases/latest/download/takalif-al-anam-es.epub

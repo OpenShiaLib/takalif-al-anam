@@ -6,7 +6,7 @@ prev: false
 next: false
 hero:
   title: "众人在伊玛目(愿主赐他吉庆与平安)隐遁期间的义务"
-  tagline: "14 章 · 0 印刷页 · 2 注释"
+  tagline: "14 章 · 0 印刷页 · 0 注释"
   actions:
     - text: 下载 EPUB
       link: https://github.com/OpenShiaLib/takalif-al-anam/releases/latest/download/takalif-al-anam-zh.epub

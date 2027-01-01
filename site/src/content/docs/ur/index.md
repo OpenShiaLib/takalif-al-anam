@@ -6,7 +6,7 @@ prev: false
 next: false
 hero:
   title: "تکالیف الانام فی غیبۃ الامام (علیہ الصلاۃ والسلام)"
-  tagline: "14 فصل · 0 صفحاتِ چاپی · 2 پاورقی"
+  tagline: "14 فصل · 0 صفحاتِ چاپی · 0 پاورقی"
   actions:
     - text: ڈاؤن لوڈ EPUB
       link: https://github.com/OpenShiaLib/takalif-al-anam/releases/latest/download/takalif-al-anam-ur.epub

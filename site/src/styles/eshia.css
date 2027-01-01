@@ -342,3 +342,20 @@ html[dir='rtl'] .sl-markdown-content a {
   font-size: clamp(0.95rem, 1.5vw, 1.1rem);
   color: var(--sl-color-gray-2);
 }
+
+/* ---- Verbatim Arabic-script quotes (Qur'an / Hadith) across all locales ---- */
+.eshia-ar-quote {
+  direction: rtl;
+  text-align: right;
+  font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+  font-size: 1.12rem;
+  line-height: 2;
+  margin-block: 1rem;
+  padding: 0.55rem 1rem;
+  border-right: 3px solid var(--sl-color-accent);
+  background: color-mix(in srgb, var(--sl-color-bg-nav) 65%, transparent);
+  border-radius: 0.35rem;
+}
+.eshia-ar-quote p {
+  margin: 0;
+}

@@ -6,7 +6,7 @@ prev: false
 next: false
 hero:
   title: "Les devoirs des créatures durant l’occultation de l’Imam (que la prière et la paix soient sur lui)"
-  tagline: "14 chapitres · 0 pages imprimées · 2 notes"
+  tagline: "14 chapitres · 0 pages imprimées · 0 notes"
   actions:
     - text: Télécharger EPUB
       link: https://github.com/OpenShiaLib/takalif-al-anam/releases/latest/download/takalif-al-anam-fr.epub
